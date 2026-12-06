@@ -1,0 +1,65 @@
+SAMIKSHA S
+Creative Technology Enthusiast
+Email: samikshasenthilkumarr@gmail.com
+Location: Madurai, India
+
+PROFESSIONAL SUMMARY
+Computer Science and Analytics student with internship exposure in software testing, UI/UX design, bug reporting, data analysis and product marketing. Interested in creating useful, thoughtful and meaningful digital experiences.
+
+INTERNSHIP EXPERIENCE
+Digital Marketing Intern
+Rajagiri Information Systems, Madurai
+Duration: 15 Days
+- Performed software testing and reported bugs.
+- Reviewed patient and doctor application workflows.
+- Researched healthcare data, clinics and hospitals.
+- Created Canva posters.
+- Worked on SEO-based digital content.
+
+UI/UX Design Intern
+Ozie Technology Pvt. Ltd., Madurai
+Duration: 15 Days
+- Designed a UI/UX concept for the COZYCREW application using Figma.
+- Gained practical exposure to wireframing and prototyping.
+- Applied UX principles.
+- Experienced collaborative design workflows.
+
+Product Marketing Intern
+S.V.S Foods, Madurai
+Duration: 15 Days
+- Created an advertisement for an S.V.S Foods product.
+- The advertisement won an internship prize.
+- Researched competitors and market trends.
+- Prepared product-focused marketing materials.
+- Created website copy and emails.
+
+FEATURED PROJECT
+AI-Powered Digital Accessibility Platform for Hearing-Impaired People
+- Real-time meeting communication platform concept.
+- Converts speech into live captions.
+- Recognizes sign language through a camera.
+- Supports communication between hearing and hearing-impaired participants.
+
+SKILLS
+Software Testing: Software Testing, Bug Reporting, Application Workflow Review
+UI/UX and Design: UI/UX Design, Figma, Wireframing, Prototyping, UX Principles, Canva, Web Design
+Programming and Development: Python, HTML, Flask
+Data and Technology: Database Fundamentals, Data Visualization, Machine Learning Basics
+Professional Skills: Communication, Teamwork, Adaptability, Problem-Solving
+
+EDUCATION
+B.Sc. Computer Science & Analytics
+Manikam Ramasamy College of Arts and Science (MRCAS), Madurai
+Currently in 3rd Year
+CGPA: 7.9/10
+
+CERTIFICATIONS
+- ChatGPT for Everyone - GUVI
+- Python - GUVI
+- Introduction to Data Engineering and Big Data - GUVI
+- Additional courses completed through Infosys Springboard
+
+ACHIEVEMENTS AND ACTIVITIES
+- Participated in inter-college hackathons and developed technology solution concepts.
+- Participated in Google Developer workshops and technical events.
+- Created an advertisement during the S.V.S Foods internship that won a prize.
